@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>G. Tejashree — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue-1: #0b69a3;
+      --blue-2: #0e81c7;
+      --card-bg: rgba(255,255,255,0.06);
+      --glass: rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color: #f7fbff;
+      background: linear-gradient(135deg,var(--blue-1),var(--blue-2));
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:40px 20px;
+    }
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border-radius:16px;
+      padding:28px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.35);
+      backdrop-filter: blur(6px);
+    }
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+    }
+    .photo{
+      width:120px;height:120px;border-radius:999px;flex:0 0 120px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px solid rgba(255,255,255,0.08);
+    }
+    .photo img{width:100%;height:100%;object-fit:cover}
+    h1{margin:0;font-size:22px}
+    h2{margin:0;font-weight:600;font-size:14px;opacity:0.95}
+    .tag{margin-top:6px;font-size:13px;opacity:0.9}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:20px;
+      margin-top:20px;
+    }
+    .card{background:var(--card-bg);padding:18px;border-radius:12px}
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+    .section-title h3{margin:0;font-size:15px}
+    ul{margin:0;padding-left:18px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.06);padding:6px 10px;border-radius:999px;font-size:13px}
+    .project{margin-bottom:12px}
+    .small{font-size:13px;opacity:0.9}
+    .contact-item{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,0.08);text-decoration:none;color:inherit;font-weight:600}
+
+    /* responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr}
+      .photo{width:96px;height:96px;flex:0 0 96px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="photo" title="Profile image">
+        <!-- Replace the src with your profile image path -->
+        <img src="https://via.placeholder.com/400x400.png?text=Your+Photo" alt="G. Tejashree">
+      </div>
+      <div>
+        <h1>G. Tejashree</h1>
+        <h2>BCA 2nd Year (B) — Arcot Sri Mahalakshmi Women's College, Villapakkam</h2>
+        <div class="tag small">Web developer & student • Problem solving • Learning new skills</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="section-title"><h3>About</h3></div>
+          <p class="small">I am currently studying BCA (2nd year - Section B) at Arcot Sri Mahalakshmi Women's College, Villapakkam. I enjoy building small web projects, solving programming problems, and learning new technologies.</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><h3>Education</h3></div>
+          <ul class="small">
+            <li><strong>BCA</strong> — Arcot Sri Mahalakshmi Women's College (current)</li>
+            <li><strong>Higher Secondary</strong> — Vivekananda Vidyalaya Matric Higher Secondary School, Arakkonam Kavanoor Road</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><h3>Projects</h3></div>
+          <div class="project">
+            <strong>Personal Portfolio Website</strong>
+            <div class="small">A responsive single-page HTML/CSS portfolio to showcase work and contact details.</div>
+          </div>
+          <div class="project">
+            <strong>Mini Library Management System (C++)</strong>
+            <div class="small">Console-based application to manage books, borrowing and returning.</div>
+          </div>
+          <div class="project">
+            <strong>Simple Calculator (Python)</strong>
+            <div class="small">A small program implementing basic arithmetic operations.</div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><h3>Experience & Workshops</h3></div>
+          <ul class="small">
+            <li>Web development internship at [company name] — worked on front-end development</li>
+            <li>College projects and participation in multiple workshops</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><h3>Achievements</h3></div>
+          <ul class="small">
+            <li>Winner — College coding contest</li>
+            <li>Participant — National level hackathon</li>
+            <li>Certificate in Web Designing</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside>
+        <section class="card">
+          <div class="section-title"><h3>Skills</h3></div>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">C</span>
+            <span class="skill">C++</span>
+            <span class="skill">Python (basics)</span>
+            <span class="skill">Problem solving</span>
+            <span class="skill">Communication</span>
+            <span class="skill">Teamwork</span>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><h3>Contact</h3></div>
+          <div class="contact-item small"><strong>Email:</strong> your.email@example.com</div>
+          <div class="contact-item small"><strong>Phone:</strong> +91-XXXXXXXXXX</div>
+          <div style="margin-top:12px"><a class="btn" href="mailto:your.email@example.com">Email Me</a></div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><h3>Hobbies</h3></div>
+          <div class="small">Drawing • Singing • Writing • Playing • Learning new skills</div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><h3>Quick Links</h3></div>
+          <div class="small"><a class="btn" href="#projects">Projects</a> <a class="btn" href="#contact" style="margin-left:8px">Contact</a></div>
+        </section>
+      </aside>
+    </div>
+
+    <footer style="margin-top:20px;text-align:center;opacity:0.9;font-size:13px">
+      © G. Tejashree — Built with HTML, CSS & JavaScript. Replace placeholders (email, phone, company name) before publishing.
+    </footer>
+  </div>
+
+  <!-- Optional JS: Add small interactivity if you want -->
+  <script>
+    // Example: smooth scroll for quick links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href')) || document.body;
+        target.scrollIntoView({behavior:'smooth'});
+      })
+    })
+  </script>
+</body>
+</html>
